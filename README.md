@@ -1,2 +1,2 @@
-# CodeAlpha_LanguageTranslator.
+# CodeAlpha_LanguageTranslator
 translatator
